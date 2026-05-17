@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Sjöslag</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div id="app">
+            <h1>Sjöslag</h1>
+
+            <!-- Lobby -->
+            <div id="lobby">
+                <div id="name-section">
+                    <label for="player-name">Ditt namn:</label>
+                    <input
+                        type="text"
+                        id="player-name"
+                        placeholder="Ange namn..."
+                        maxlength="20"
+                    />
+                </div>
+
+                <div id="rooms-area">
+                    <div id="rooms-panel">
+                        <h2>Tillgängliga rum</h2>
+                        <ul id="room-list">
+                            <li class="no-rooms">Inga rum än...</li>
+                        </ul>
+                        <button id="refresh-btn">Uppdatera</button>
+                    </div>
+
+                    <div id="create-panel">
+                        <h2>Skapa nytt rum</h2>
+                        <input
+                            type="text"
+                            id="room-name-input"
+                            placeholder="Rummets namn..."
+                            maxlength="30"
+                        />
+                        <button id="create-btn">Skapa rum</button>
+                    </div>
+                </div>
+
+                <p id="error-msg" class="hidden"></p>
+            </div>
+
+            <!-- Väntrum -->
+            <div id="waiting-room" class="hidden">
+                <h2 id="room-title"></h2>
+                <p id="waiting-status"></p>
+                <ul id="player-list"></ul>
+                <button id="leave-btn">Lämna rummet</button>
+            </div>
+        </div>
+
+        <script src="/socket.io/socket.io.js"></script>
+        <script src="app.js"></script>
+    </body>
+</html>

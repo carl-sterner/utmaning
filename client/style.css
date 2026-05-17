@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #1a2030;
+    color: #d0dde8;
+    font-size: 15px;
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+#app {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #7ec8e3;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    color: #9ab8cc;
+    border-bottom: 1px solid #2e3f52;
+    padding-bottom: 6px;
+}
+
+input[type="text"] {
+    background: #111820;
+    border: 1px solid #2e3f52;
+    color: #d0dde8;
+    padding: 8px 10px;
+    font-size: 14px;
+    width: 100%;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #4a8fa8;
+}
+
+button {
+    background: #1e3a4a;
+    border: 1px solid #3a6070;
+    color: #9ab8cc;
+    padding: 8px 16px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #2a4e61;
+    color: #d0dde8;
+}
+
+#name-section {
+    margin-bottom: 24px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#name-section label {
+    white-space: nowrap;
+    color: #9ab8cc;
+}
+
+#name-section input {
+    max-width: 220px;
+}
+
+#rooms-area {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+#rooms-panel {
+    flex: 1;
+}
+
+#create-panel {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+#room-list {
+    list-style: none;
+    border: 1px solid #2e3f52;
+    min-height: 120px;
+    margin-bottom: 8px;
+}
+
+#room-list li {
+    padding: 8px 12px;
+    border-bottom: 1px solid #1e2d3a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#room-list li:last-child {
+    border-bottom: none;
+}
+
+#room-list li.no-rooms {
+    color: #4a6070;
+    font-style: italic;
+}
+
+#room-list li button {
+    margin: 0;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+#room-list li.full span.count {
+    color: #c0504a;
+}
+
+#error-msg {
+    color: #c06060;
+    margin-top: 14px;
+    padding: 8px;
+    border: 1px solid #5a2020;
+    background: #1f1010;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Väntrum */
+#waiting-room {
+    border: 1px solid #2e3f52;
+    padding: 20px;
+}
+
+#waiting-status {
+    color: #6aaa6a;
+    margin: 12px 0;
+}
+
+#player-list {
+    list-style: none;
+    margin: 12px 0 20px 0;
+}
+
+#player-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid #1e2d3a;
+}
+
+#player-list li::before {
+    content: "▸ ";
+    color: #4a8fa8;
+}
