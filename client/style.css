@@ -13,7 +13,7 @@ body {
 }
 
 #app {
-    max-width: 700px;
+    max-width: 900px;
     margin: 0 auto;
 }
 
@@ -84,9 +84,7 @@ button:hover {
     align-items: flex-start;
 }
 
-#rooms-panel {
-    flex: 1;
-}
+#rooms-panel { flex: 1; }
 
 #create-panel {
     width: 220px;
@@ -108,9 +106,7 @@ button:hover {
     align-items: center;
 }
 
-#room-list li:last-child {
-    border-bottom: none;
-}
+#room-list li:last-child { border-bottom: none; }
 
 #room-list li.no-rooms {
     color: #4a6070;
@@ -123,9 +119,7 @@ button:hover {
     font-size: 12px;
 }
 
-#room-list li.full span.count {
-    color: #c0504a;
-}
+#room-list li.full span.count { color: #c0504a; }
 
 #error-msg {
     color: #c06060;
@@ -135,9 +129,7 @@ button:hover {
     background: #1f1010;
 }
 
-.hidden {
-    display: none !important;
-}
+.hidden { display: none !important; }
 
 /* Väntrum */
 #waiting-room {
@@ -163,4 +155,105 @@ button:hover {
 #player-list li::before {
     content: "▸ ";
     color: #4a8fa8;
+}
+
+/* Placering */
+#placement-screen {
+    max-width: 500px;
+}
+
+#place-controls {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0;
+}
+
+#place-status {
+    color: #9ab8cc;
+    margin-bottom: 6px;
+}
+
+#waiting-opponent-msg {
+    color: #6aaa6a;
+    margin-top: 12px;
+}
+
+/* Brädena */
+#boards {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.board-wrap { flex-shrink: 0; }
+
+table.grid {
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+table.grid td {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #2e3f52;
+    background: #111820;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    font-size: 13px;
+    color: #d0dde8;
+    user-select: none;
+}
+
+table.grid td:hover {
+    background: #1e3040;
+}
+
+table.grid td.ship {
+    background: #2a4a5a;
+}
+
+table.grid td.hit {
+    background: #5a1010;
+    color: #ff6060;
+    cursor: default;
+}
+
+table.grid td.miss {
+    background: #111820;
+    color: #4a6070;
+    cursor: default;
+}
+
+/* Turn status */
+#turn-status {
+    font-size: 1rem;
+    padding: 8px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #2e3f52;
+    background: #111820;
+}
+
+#turn-status.your-turn {
+    border-color: #3a7a3a;
+    background: #0f1f0f;
+    color: #6aaa6a;
+}
+
+/* Slut */
+#end-screen {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#end-screen h2 {
+    font-size: 1.8rem;
+    border: none;
+    margin-bottom: 20px;
+}
+
+#play-again-btn {
+    font-size: 14px;
+    padding: 10px 24px;
 }

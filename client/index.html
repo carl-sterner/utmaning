@@ -13,12 +13,7 @@
             <div id="lobby">
                 <div id="name-section">
                     <label for="player-name">Ditt namn:</label>
-                    <input
-                        type="text"
-                        id="player-name"
-                        placeholder="Ange namn..."
-                        maxlength="20"
-                    />
+                    <input type="text" id="player-name" placeholder="Ange namn..." maxlength="20" />
                 </div>
 
                 <div id="rooms-area">
@@ -32,12 +27,7 @@
 
                     <div id="create-panel">
                         <h2>Skapa nytt rum</h2>
-                        <input
-                            type="text"
-                            id="room-name-input"
-                            placeholder="Rummets namn..."
-                            maxlength="30"
-                        />
+                        <input type="text" id="room-name-input" placeholder="Rummets namn..." maxlength="30" />
                         <button id="create-btn">Skapa rum</button>
                     </div>
                 </div>
@@ -51,6 +41,40 @@
                 <p id="waiting-status"></p>
                 <ul id="player-list"></ul>
                 <button id="leave-btn">Lämna rummet</button>
+            </div>
+
+            <!-- Placering av skepp -->
+            <div id="placement-screen" class="hidden">
+                <h2>Placera dina skepp</h2>
+                <p id="place-status"></p>
+                <div id="place-controls">
+                    <span>Placerar: <strong id="current-ship-name"></strong></span>
+                    <button id="orientation-btn">Horisontell</button>
+                </div>
+                <div id="own-grid-place"></div>
+                <button id="ready-btn" class="hidden">Klar!</button>
+                <p id="waiting-opponent-msg" class="hidden">Väntar på att motståndaren placerar sina skepp...</p>
+            </div>
+
+            <!-- Spelet -->
+            <div id="game-screen" class="hidden">
+                <p id="turn-status"></p>
+                <div id="boards">
+                    <div class="board-wrap">
+                        <h2>Ditt bräde</h2>
+                        <div id="own-grid"></div>
+                    </div>
+                    <div class="board-wrap">
+                        <h2>Motståndarens bräde</h2>
+                        <div id="enemy-grid"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slut -->
+            <div id="end-screen" class="hidden">
+                <h2 id="result-text"></h2>
+                <button id="play-again-btn">Tillbaka till lobbyn</button>
             </div>
         </div>
 
